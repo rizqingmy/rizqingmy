@@ -1,10 +1,14 @@
 {
- "key": "7067bf85",
- "stars": 1,
- "contributions": 45,
- "repos": 7,
- "followers": 2,
+ "key": "bd7c8233",
+ "stars": 4,
+ "contributions": 58,
+ "repos": 9,
+ "followers": 5,
  "languages": [
+  [
+   "Kotlin",
+   388488
+  ],
   [
    "Python",
    199518
@@ -97,26 +101,39 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 10,
     "day": 1,
     "today": false
    },
    {
     "c": 0,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [],
  "all": [
+  {
+   "name": "blueos-chibi-coui",
+   "url": "https://github.com/rizqingmy/blueos-chibi-coui",
+   "text": "BA Companion (previously BlueOS Companion) — non-root 3D chibi stage & overlay on Android 8.0+, lowkey mostly inspired by Mochy cuz it looks frkin GOOD frfr ✨",
+   "fork": false,
+   "stars": 3,
+   "language": "Kotlin",
+   "topics": []
+  },
   {
    "name": "coloros_port",
    "url": "https://github.com/rizqingmy/coloros_port",
@@ -124,6 +141,15 @@
    "fork": false,
    "stars": 1,
    "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "HyperAlive",
+   "url": "https://github.com/rizqingmy/HyperAlive",
+   "text": "在HyperOS4上实现魅族alive壁纸",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
    "topics": []
   },
   {
