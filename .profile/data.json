@@ -1,17 +1,17 @@
 {
- "key": "a1d95308",
- "stars": 4,
- "contributions": 81,
- "repos": 13,
+ "key": "57ae6e3b",
+ "stars": 5,
+ "contributions": 82,
+ "repos": 12,
  "followers": 6,
  "languages": [
   [
    "Kotlin",
-   1061738
+   1108237
   ],
   [
    "Python",
-   204941
+   199518
   ],
   [
    "C++",
@@ -119,16 +119,20 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 3,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 3
  },
  "pins": [],
@@ -138,7 +142,7 @@
    "url": "https://github.com/rizqingmy/blueos-chibi-coui",
    "text": "BA Companion (previously BlueOS Companion) — non-root 3D chibi stage & overlay on Android 8.0+, lowkey mostly inspired by Mochy cuz it looks frkin GOOD frfr ✨💯 (no cap, pure aura)",
    "fork": false,
-   "stars": 3,
+   "stars": 4,
    "language": "Kotlin",
    "topics": []
   },
@@ -149,15 +153,6 @@
    "fork": false,
    "stars": 1,
    "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "onigiri-dsu-lab",
-   "url": "https://github.com/rizqingmy/onigiri-dsu-lab",
-   "text": "Minimal DSU smoke-test builder for Galaxy Z Flip5 (b5q) using Z Fold5 (q5q) One UI 9 / 8.5 firmware",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   },
   {
